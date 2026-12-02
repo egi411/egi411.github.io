@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Демонстрационный сайт, не индексировать.
+Sitemap: https://egi411.github.io/welcome/sitemap.xml

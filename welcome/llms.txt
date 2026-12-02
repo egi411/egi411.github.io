@@ -1,0 +1,28 @@
+# Вэлком РБ
+
+> Демонстрационная версия многостраничного сайта туроператора из Уфы. Программы, цены и даты — примеры, не действующее предложение. Реальные платежи отключены.
+
+## Страницы
+
+- [Казань, Болгар и Свияжск](https://egi411.github.io/welcome/tours/kazan-bolgar-sviyazhsk/)
+- [Петербург в вашем ритме](https://egi411.github.io/welcome/tours/saint-petersburg/)
+- [Астана: город новых линий](https://egi411.github.io/welcome/tours/astana/)
+- [Узбекистан: навстречу Востоку](https://egi411.github.io/welcome/tours/uzbekistan/)
+- [Торатау: день среди шиханов](https://egi411.github.io/welcome/tours/toratau/)
+- [На рахате по Агидели](https://egi411.github.io/welcome/tours/agidel/)
+- [Главная](https://egi411.github.io/welcome/)
+- [Каталог туров](https://egi411.github.io/welcome/tours/)
+- [Школьные туры](https://egi411.github.io/welcome/school/)
+- [Блог](https://egi411.github.io/welcome/blog/)
+- [О нас](https://egi411.github.io/welcome/about/)
+- [Отзывы](https://egi411.github.io/welcome/reviews/)
+- [Как забронировать, оплатить и вернуть](https://egi411.github.io/welcome/booking/)
+- [Контакты](https://egi411.github.io/welcome/contacts/)
+- [Политика обработки персональных данных](https://egi411.github.io/welcome/privacy.html)
+- [Политика cookie](https://egi411.github.io/welcome/cookies/)
+- [Условия заказа и заключения договора](https://egi411.github.io/welcome/offer/)
+- [Согласие на обработку персональных данных](https://egi411.github.io/welcome/consent/)
+- [Автобусные туры из Уфы: как выбрать свою поездку](https://egi411.github.io/welcome/blog/avtobusnye-tury-iz-ufy/)
+- [Что взять в автобусный тур: удобный список в дорогу](https://egi411.github.io/welcome/blog/chto-vzyat-v-avtobusnyy-tur/)
+- [Казань за три дня: как распределить впечатления](https://egi411.github.io/welcome/blog/kazan-za-tri-dnya/)
+- [Как подготовить школьную экскурсию: от идеи до заявки](https://egi411.github.io/welcome/blog/shkolnaya-ekskursiya-podgotovka/)

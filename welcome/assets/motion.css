@@ -1,0 +1,27 @@
+/* Hallmark · component enrichment · existing green/blue system
+ * pre-emit critique: P5 H5 E5 S5 R5 V4 */
+.site-header .custom-logo{width:218px;max-width:none;height:auto;max-height:73px;object-fit:contain;object-position:left center}
+.site-footer .custom-logo{width:218px;max-width:none;height:auto;max-height:none;filter:brightness(0) invert(1);object-fit:contain}
+.button .icon,.text-link .icon,.header-contact .icon{transition:transform var(--dur-normal) var(--ease-out)}
+@media(hover:hover){.button:hover:not(:disabled) .icon,.text-link:hover .icon{transform:translateX(4px)}.header-contact:hover .icon{transform:translate(2px,-2px)}}
+[data-motion].is-pending{opacity:0;transform:translate3d(0,24px,0)}
+[data-motion]{transition:opacity 700ms var(--ease-out),transform 900ms var(--ease-out);transition-delay:var(--reveal-delay,0ms)}
+[data-motion].is-visible{opacity:1;transform:none}
+[data-motion=photo].is-pending{transform:translate3d(0,18px,0) scale(.98)}
+.trip-hero-copy{animation:trip-arrival 800ms var(--ease-out) both}.trip-cover{animation:trip-arrival 1000ms var(--ease-out) 90ms both}.trip-cover>img{animation:trip-photo-settle 1600ms var(--ease-out) both;transform-origin:50% 45%}
+@keyframes trip-arrival{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes trip-photo-settle{from{transform:scale(1.055)}to{transform:scale(1)}}
+.trip-photo-dialog{border:0;border-radius:var(--radius-lg);background:var(--color-paper);color:var(--color-ink);width:min(1200px,calc(100% - 64px));max-width:none;max-height:calc(100dvh - 48px);padding:24px;overflow:auto}
+.trip-photo-dialog[open]{display:grid;gap:16px;animation:trip-arrival 350ms var(--ease-out)}
+.trip-photo-dialog::backdrop{background:var(--color-overlay)}
+.trip-photo-close,.trip-photo-toolbar>button{display:grid;place-items:center;width:44px;height:44px;border:var(--rule);border-radius:50%;background:var(--color-white);color:var(--color-green);flex-shrink:0}
+.trip-photo-close{position:absolute;right:16px;top:16px;z-index:2}.trip-photo-close:hover,.trip-photo-toolbar>button:hover{background:var(--color-green-light)}
+.trip-photo-frame{height:min(66dvh,calc(min(1152px,100vw - 112px) / var(--photo-ratio,1.5)));background:var(--color-sky);border-radius:var(--radius-md);position:relative;display:grid;place-items:center;overflow:hidden}
+.trip-photo-frame>img{height:100%;width:100%;object-fit:contain;opacity:1;transition:opacity var(--dur-normal)}.trip-photo-frame.is-loading>img{opacity:0}
+.trip-photo-frame.is-loading::after{content:"";position:absolute;width:25px;height:25px;border:2px solid var(--color-line);border-top-color:var(--color-green);border-radius:50%;animation:loading 700ms linear infinite}
+.trip-photo-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px}.trip-photo-toolbar>button:first-child>.icon{transform:rotate(180deg)}.trip-photo-toolbar>div{text-align:center}.trip-photo-toolbar h2{font-size:22px;letter-spacing:-.035em;line-height:1.3}.trip-photo-counter{font-size:11px;color:var(--color-muted);margin-top:4px}.trip-photo-credits{font-size:10px;text-align:center;color:var(--color-muted)}.trip-photo-credits a{text-decoration:underline;text-underline-offset:3px}
+.trip-photo-error{padding:25px;text-align:center;font-size:14px;color:var(--color-muted)}
+@media(max-width:950px){.site-header .custom-logo{width:196px;max-height:65px}}
+@media(max-width:640px){.site-header .custom-logo{width:166px;max-height:56px}.site-footer .custom-logo{width:184px}.trip-photo-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 24px);border-radius:16px;padding:12px;gap:12px}.trip-photo-frame{height:min(65dvh,calc((100vw - 44px) / var(--photo-ratio,1.5)));border-radius:10px}.trip-photo-close{width:40px;height:40px;right:18px;top:18px}.trip-photo-toolbar{gap:10px}.trip-photo-toolbar h2{font-size:17px}.trip-photo-toolbar>button{width:40px;height:40px}.trip-photo-toolbar>button .icon{height:20px;width:20px}.trip-photo-counter{font-size:10px}.trip-photo-credits{font-size:9px;padding:0 12px}.trip-photo-error{font-size:12px}}
+@media(max-width:359px){.site-header .custom-logo{width:178px}.site-header .header-contact{display:none}}
+@media(prefers-reduced-motion:reduce){[data-motion],[data-motion].is-pending,[data-motion=photo].is-pending{opacity:1!important;transform:none!important;transition:none!important}.trip-hero-copy,.trip-cover,.trip-cover>img,.trip-photo-dialog[open]{animation:none!important}.button .icon,.text-link .icon,.header-contact .icon{transition:none!important}.button:hover .icon,.text-link:hover .icon,.header-contact:hover .icon{transform:none!important}.trip-photo-frame.is-loading::after{animation:none;border-color:var(--color-line);border-top-color:var(--color-green)}}

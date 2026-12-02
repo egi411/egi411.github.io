@@ -1,0 +1,149 @@
+[
+  {
+    "file": "hero.webp",
+    "source": "https://www.pexels.com/photo/13391376/",
+    "download": "https://images.pexels.com/photos/13391376/pexels-photo-13391376.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "Pexels License",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 283656
+  },
+  {
+    "file": "bashkiria.webp",
+    "source": "https://images.unsplash.com/photo-1693884650641-44d712b18c2b?auto=format&fit=crop&w=1600&q=85",
+    "download": "https://images.unsplash.com/photo-1693884650641-44d712b18c2b?auto=format&fit=crop&w=1600&q=85",
+    "license": "Unsplash License; Daniil Silantev",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 179282
+  },
+  {
+    "file": "toratau.webp",
+    "source": "https://images.unsplash.com/photo-1630390665522-c597a6b8a2cb?auto=format&fit=crop&w=1400&q=85",
+    "download": "https://images.unsplash.com/photo-1630390665522-c597a6b8a2cb?auto=format&fit=crop&w=1400&q=85",
+    "license": "Unsplash License; Pavel Neznanov; иллюстрация природы",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 236376
+  },
+  {
+    "file": "river.webp",
+    "source": "https://images.unsplash.com/photo-1657311172970-57e072a9db29?auto=format&fit=crop&w=1400&q=85",
+    "download": "https://images.unsplash.com/photo-1657311172970-57e072a9db29?auto=format&fit=crop&w=1400&q=85",
+    "license": "Unsplash License; Marat Badykov; река не идентифицирована",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 299148
+  },
+  {
+    "file": "school.webp",
+    "source": "https://www.pexels.com/photo/4415161/",
+    "download": "https://images.pexels.com/photos/4415161/pexels-photo-4415161.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "license": "Pexels License; иллюстрация природы",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 194870
+  },
+  {
+    "file": "kazan.webp",
+    "source": "https://unsplash.com/photos/QdcjZppwMK8",
+    "download": "https://images.unsplash.com/photo-1691360022796-43907daf0b0e?auto=format&fit=crop&w=1400&q=85",
+    "license": "Unsplash License; Red Shuheart; Казань",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 211742
+  },
+  {
+    "file": "petersburg.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Russia.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Saint_Petersburg_Russia.jpg",
+    "license": "Public domain, Pixabay; см. первоисточник",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 291212
+  },
+  {
+    "file": "astana.webp",
+    "source": "https://unsplash.com/photos/JvQCPAtNMGw",
+    "download": "https://images.unsplash.com/photo-1666975823342-3b755b3784d4?auto=format&fit=crop&w=1400&q=85",
+    "license": "Unsplash License; Астана",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 155904
+  },
+  {
+    "file": "samarkand.webp",
+    "source": "https://unsplash.com/photos/7EaX1nJ9PL0",
+    "download": "https://images.unsplash.com/photo-1667698346537-5230acad6846?auto=format&fit=crop&w=1400&q=85",
+    "license": "Unsplash License; Самарканд",
+    "use": "Иллюстрация для демонстрационного макета",
+    "bytes": 229072
+  },
+  {
+    "file": "petersburg-palace.jpg",
+    "source": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-large-building-aOp1lM_OfB8",
+    "author": "András Rátonyi",
+    "license": "Unsplash License",
+    "download": "https://images.unsplash.com/photo-1648369685537-a1cb5e92e9d4?auto=compress&fit=max&w=1440&q=82&fm=jpg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 375605
+  },
+  {
+    "file": "petersburg-museum.jpg",
+    "source": "https://unsplash.com/photos/gold-uplight-chandelier-on-ceiling-JLWiAwkRnpA",
+    "author": "Asya",
+    "license": "Unsplash License",
+    "download": "https://images.unsplash.com/photo-1582181524507-4ec8300ffbfc?auto=compress&fit=max&w=1440&q=82&fm=jpg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 649890
+  },
+  {
+    "file": "petersburg-evening.jpg",
+    "source": "https://unsplash.com/photos/ornate-historic-building-illuminated-at-night-reflecting-in-water-2X4lAL6YlZs",
+    "author": "Nikita Kulikov",
+    "license": "Unsplash License",
+    "download": "https://images.unsplash.com/photo-1764062074812-7207f7fa728c?auto=compress&fit=max&w=1440&q=82&fm=jpg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 327588
+  },
+  {
+    "file": "astana-river.jpg",
+    "source": "https://unsplash.com/photos/a-large-body-of-water-with-buildings-in-the-background-NXhgVLAne_U",
+    "author": "forzaalisherka",
+    "license": "Unsplash License",
+    "download": "https://images.unsplash.com/photo-1721122305790-ead798a95c2c?auto=compress&fit=max&w=1440&q=82&fm=jpg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 810131
+  },
+  {
+    "file": "astana-bridge.jpg",
+    "source": "https://unsplash.com/photos/a-large-white-structure-sitting-in-the-middle-of-a-body-of-water-Lk6k4nDCOD8",
+    "author": "Tim Broadbent",
+    "license": "Unsplash License",
+    "download": "https://images.unsplash.com/photo-1681365512853-0a071c982e2c?auto=compress&fit=max&w=1440&q=82&fm=jpg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 279903
+  },
+  {
+    "file": "uzbekistan-craft.jpg",
+    "source": "https://unsplash.com/photos/textiles-and-rugs-in-bukhara-courtyard-UqxC3P3XBLQ",
+    "author": "Dave Meckler",
+    "license": "Unsplash License",
+    "download": "https://images.unsplash.com/photo-1790781715922-c5ec3a096dc3?auto=compress&fit=max&w=1440&q=82&fm=jpg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 407707
+  },
+  {
+    "file": "sviyazhsk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sviiazhsk.jpg",
+    "original": "Sviiazhsk.jpg",
+    "author": "Avram",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 210709
+  },
+  {
+    "file": "bolgar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bolgar_mosque.jpeg",
+    "original": "Bolgar mosque.jpeg",
+    "author": "Alexey Nikolsky / Kremlin.ru",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bolgar_mosque.jpeg",
+    "use": "Иллюстрация программы; не фотография поездки компании",
+    "bytes": 131781
+  }
+]
