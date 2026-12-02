@@ -1,5 +1,5 @@
 User-agent: *
 Disallow: /
 
-# Демонстрационный сайт, не индексировать.
+# Индексация закрыта.
 Sitemap: https://egi411.github.io/welcome/sitemap.xml

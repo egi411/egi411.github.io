@@ -105,7 +105,7 @@
    if(date&&!date.value)return showError('Выберите удобную дату поездки.',date);
    if(group&&(!group.value||Number(group.value)<1||Number(group.value)>200))return showError('Укажите количество участников от 1 до 200.',group);
    if(!consent.checked)return showError('Для заявки нужно согласие на обработку персональных данных.',consent);
-   if(config.static||!config.endpoint)return showError('Отправка через сайт пока недоступна. Свяжитесь с организатором по телефону или в мессенджере.');
+   if(config.static||!config.endpoint)return showError('Не удалось отправить заявку. Свяжитесь с организатором по телефону или в мессенджере.');
    const data=Object.fromEntries(new FormData(form));data.consent=consent.checked;
    submit.disabled=true;form.dataset.state='loading';$('span',submit).textContent='Сохраняем заявку…';error.hidden=true;
    try{
