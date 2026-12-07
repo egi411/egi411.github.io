@@ -18,7 +18,7 @@
 - [Отзывы](https://egi411.github.io/welcome/reviews/)
 - [Как забронировать, оплатить и вернуть](https://egi411.github.io/welcome/booking/)
 - [Контакты](https://egi411.github.io/welcome/contacts/)
-- [Политика обработки персональных данных](https://egi411.github.io/welcome/privacy.html)
+- [Политика конфиденциальности](https://egi411.github.io/welcome/privacy.html)
 - [Политика cookie](https://egi411.github.io/welcome/cookies/)
 - [Условия заказа и заключения договора](https://egi411.github.io/welcome/offer/)
 - [Согласие на обработку персональных данных](https://egi411.github.io/welcome/consent/)
